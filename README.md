@@ -38,18 +38,6 @@
 
 ---
 
-### GitHub Stats
-
-<div align="center">
-  <img height="160" src="https://streak-stats.demolab.com?user=scrla&theme=default&hide_border=true&date_format=Y.n.j" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=scrla&theme=minimal&hide_border=true&area=true" />
-</div>
-
----
-
 ### Contact
 
 <div align="center">
